@@ -6,6 +6,7 @@
 *.BMP binary
 *.dds binary
 *.DDS binary
+*.exr binary
 *.gif binary
 *.jpg binary
 *.JPG binary
